@@ -62,7 +62,7 @@ editorconfig {
 	)
 }
 
-extra["springAiVersion"] = "2.0.1"
+extra["springAiVersion"] = "2.1.1"
 
 // Function to load environment variables from .env files
 fun loadEnvFile(profile: String, warnIfMissing: Boolean = false): Map<String, String> {
@@ -106,7 +106,7 @@ dependencies {
 	implementation("org.jetbrains.kotlin:kotlin-reflect")
 	implementation("org.thymeleaf.extras:thymeleaf-extras-springsecurity6")
 	implementation("tools.jackson.module:jackson-module-kotlin")
-	implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.1")
+	implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.3.0")
 	implementation("io.github.perplexhub:rsql-jpa-spring-boot-starter:7.0.3")
 	implementation("nl.basjes.parse.useragent:yauaa:8.3.0")
 	implementation("com.maxmind.geoip2:geoip2:5.3.0")
@@ -139,7 +139,7 @@ dependencyManagement {
 
 kotlin {
 	compilerOptions {
-		freeCompilerArgs.addAll("-Xjsr305=strict", "-Xannotation-default-target=param-property")
+		freeCompilerArgs.addAll("-Xjsr305=strict")
 	}
 }
 
